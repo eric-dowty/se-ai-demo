@@ -1,0 +1,7 @@
+THERMAL SUBSYSTEM DESIGN
+
+OVERVIEW
+Thermal subsystem manages heat rejection for power electronics and generator oil cooling.
+
+ASSUMPTIONS
+ASSUMP-THERM-001: Heat exchanger sized for baseline mission duration (4.0 hr) + 10% margin.

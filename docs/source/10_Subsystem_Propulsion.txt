@@ -1,0 +1,8 @@
+PROPULSION SUBSYSTEM DESIGN
+
+OVERVIEW
+Propulsion provides thrust and engine-mounted electrical generation.
+
+ASSUMPTIONS
+ASSUMP-PROP-001: During nominal cruise, two engine generators are available.
+ASSUMP-PROP-002: Generator output supports aircraft electrical bus demand under baseline mission duration.

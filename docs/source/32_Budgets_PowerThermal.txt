@@ -1,0 +1,13 @@
+BUDGETS: POWER & THERMAL (BASELINE)
+
+POWER BUDGET (NOMINAL CRUISE)
+- Flight Controls: 15 kW
+- Critical Avionics: 18 kW
+- Mission Compute: 12 kW (if enabled)
+- Power Electronics / Losses: 10 kW
+- Margin / Other: 45 kW
+TOTAL: 100 kW continuous (baseline)
+
+THERMAL BUDGET
+Heat exchanger sized for baseline mission duration (4.0 hr) + 10% margin.
+Sustained generator output above 55 kW per engine increases oil cooling demand.

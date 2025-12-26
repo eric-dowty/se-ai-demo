@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "se-ai-demo"
+version = "0.3.0"
+description = "Systems Engineering AI demo (Strands): doc ingestion + retrieval + multi-agent workflow + grader loop"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Eric Dowty" }]
+dependencies = [
+  "numpy>=1.24",
+  "pydantic>=2.6",
+  "openai>=1.40.0",
+  "strands-agents[openai]>=1.0.0",
+  "strands-agents-tools>=0.2.0",
+]
+
+[project.scripts]
+se-ai-demo = "se_ai_demo.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/se_ai_demo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+no_implicit_optional = true

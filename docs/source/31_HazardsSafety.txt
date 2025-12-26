@@ -1,0 +1,13 @@
+HAZARDS & SAFETY NOTES
+
+HAZ-001 Loss of Electrical Power
+Loss of electrical power may lead to loss of avionics and flight control compute.
+Mitigation: load shedding + redundancy + transient handling.
+
+HAZ-002 Thermal Runaway in Power Electronics
+Sustained overload may increase thermal stress in power electronics.
+Mitigation: thermal monitoring, load limiting, safe shutdown.
+
+HAZ-003 Generator Overtemp
+Sustained high generator output may cause generator overheating.
+Mitigation: telemetry + EPS load management + operational constraints.

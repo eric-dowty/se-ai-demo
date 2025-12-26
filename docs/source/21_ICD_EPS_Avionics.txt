@@ -1,0 +1,4 @@
+ICD: EPS ↔ AVIONICS
+
+- EPS provides continuous power to critical avionics.
+- Avionics report load state and allow shedding of non-critical compute.

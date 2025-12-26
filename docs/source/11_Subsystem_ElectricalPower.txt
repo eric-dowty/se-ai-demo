@@ -1,0 +1,11 @@
+ELECTRICAL POWER SUBSYSTEM DESIGN
+
+OVERVIEW
+The electrical power system (EPS) distributes generator power to the aircraft bus and manages loads.
+
+CAPABILITIES
+- 100 kW continuous bus availability in nominal cruise.
+- 110 kW transient for <= 5 minutes with load-shedding strategy.
+
+NOTES
+Sustained load near limits reduces thermal margin and may require operational constraints.

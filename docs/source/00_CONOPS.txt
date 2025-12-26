@@ -1,0 +1,17 @@
+AQUILA-X CONOPS
+
+MISSION SUMMARY
+Aquila-X is a twin-engine aircraft optimized for efficient cruise and stable electrical power delivery.
+
+BASELINE MISSION PROFILE
+- Takeoff and climb to cruise altitude
+- Cruise at Mach 0.85
+- Mission endurance: 4.0 hours
+- Reserve: 30 minutes
+
+OPERATIONAL PRIORITIES
+- Electrical load stability is prioritized during climb and cruise.
+- Continuous operation of critical avionics and flight control compute is required in cruise.
+
+NOTES
+- Any mission endurance increase must be evaluated against electrical and thermal margins.

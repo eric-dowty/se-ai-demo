@@ -1,0 +1,4 @@
+ICD: EPS ↔ FLIGHT CONTROLS
+
+- Flight controls require uninterrupted electrical power in cruise.
+- EPS must prioritize flight controls loads in degraded states.

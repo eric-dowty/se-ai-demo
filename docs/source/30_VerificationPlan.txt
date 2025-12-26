@@ -1,0 +1,8 @@
+SYSTEM VERIFICATION PLAN
+
+V-TLR001-A: Demonstrate baseline 4.0 hr mission endurance in simulation with reserve margin.
+V-TLR020-A: Demonstrate 100 kW continuous bus availability in cruise configuration.
+V-TLR021-A: Demonstrate 110 kW transient for <= 5 minutes without loss of critical avionics.
+
+NOTE
+Verification procedures assume baseline mission duration unless explicitly stated.

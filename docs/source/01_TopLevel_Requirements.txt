@@ -1,0 +1,19 @@
+AQUILA-X TOP-LEVEL REQUIREMENTS (TLR)
+
+TLR-001 Mission Endurance
+The aircraft shall support a baseline mission endurance of 4.0 hours with 30 minutes reserve.
+
+TLR-010 Cruise Performance
+The aircraft shall sustain cruise at Mach 0.85 at nominal cruise altitude.
+
+TLR-020 Electrical Power Availability
+The aircraft shall provide 100 kW continuous electrical power during nominal cruise operations.
+
+TLR-021 Electrical Transients
+The aircraft shall support transient electrical loads up to 110 kW for no more than 5 minutes without loss of critical avionics.
+
+TLR-030 Avionics Availability
+Critical avionics functions shall remain available across all phases of flight, including nominal and degraded electrical operation.
+
+TLR-040 Thermal Margins
+Thermal systems shall maintain subsystem temperatures within limits across the baseline mission profile.

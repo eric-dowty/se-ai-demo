@@ -1,0 +1,5 @@
+ICD: PROPULSION ↔ EPS
+
+INTERFACE ICD-PE-003
+- Generator provides electrical output to EPS bus.
+- EPS requests load shedding under transient conditions.
